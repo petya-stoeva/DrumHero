@@ -1,0 +1,4 @@
+
+This is a game I build for an Object Oriented Class I took in college in 2023. User is prompted to enter a drum sequence, represented by a chain of the letters a, s, or d. Then they must enter a reasonable tempo, meaning a positive number between 40 and 240. After that they have the option of playing their “beat” on loop, until they enter the key “q” during any point or just playing it once through. Try it out by running the Driver file! 
+
+All .wav files were downloaded from a free, copyright free website.
